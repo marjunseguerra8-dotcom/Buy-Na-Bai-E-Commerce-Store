@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buy Na Bai | E-Commerce Store</title>
+  <link rel="icon" type="image/png" href="images/logo.png" class="logo">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Orange Glow Orbs matching reference theme -->
+  <div class="ambient-glow glow-top-left" aria-hidden="true"></div>
+  <div class="ambient-glow glow-mid-right" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand-logo" aria-label="Store Home">
+        <img 
+          src="images/logo.png" 
+          alt="Store Logo" 
+          onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22140%22 height=%2238%22><rect width=%22140%22 height=%2238%22 rx=%228%22 fill=%22%23161616%22 stroke=%22%23ff6b1a%22/><text x=%2214%22 y=%2225%22 fill=%22%23ffffff%22 font-family=%22sans-serif%22 font-weight=%22bold%22 font-size=%2216%22>IGNITE<tspan fill=%22%23ff6b1a%22>.PH</tspan></text></svg>';"
+        />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#catalog-section" class="nav-link active">Shop</a>
+        <a href="#live-section" class="nav-link">Live &amp; Unboxing</a>
+        <button type="button" class="nav-link btn-link" id="nav-orders-btn">My Orders</button>
+      </nav>
+
+      <div class="nav-actions">
+        <div id="auth-status-area"></div>
+        <button type="button" class="cart-trigger" id="open-cart-btn" aria-label="Open Shopping Cart">
+          <span>Cart</span>
+          <span class="badge-count tabular-nums" id="header-cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> PLAY &bull; CREATE &bull; COMPETE</p>
+          <h1>NEXT-LEVEL <span class="text-accent">TOYS, HOBBIES</span> &amp; SPORTS GEAR</h1>
+          <p class="hero-subtitle">
+            Curated collectibles, precision hobby kits, and pro-grade sports equipment with real-time stock tracking and transparent checkout.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#catalog-section" class="btn btn-primary">SHOP COLLECTION &rarr;</a>
+            <a href="#live-section" class="btn btn-outline">WATCH PRODUCT SHOWCASE</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase-card">
+          <div class="neon-frame" aria-hidden="true"></div>
+          <div class="showcase-inner">
+            <span class="live-pill"><span class="pulse-dot"></span> LIVE UNBOXING</span>
+            <h3>Weekend Gear Showcase</h3>
+            <p>Watch local unboxing videos in action before you add to cart.</p>
+            <div class="showcase-stats">
+              <div>
+                <strong class="tabular-nums">20</strong>
+                <span>Curated Items</span>
+              </div>
+              <div>
+                <strong class="tabular-nums">100%</strong>
+                <span>Live Stock Sync</span>
+              </div>
+              <div>
+                <strong class="tabular-nums">Fast</strong>
+                <span>PH Delivery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Shopping & Local Folder Unboxing Videos (videos/unboxing.mp4) -->
+    <section id="live-section" class="live-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> LIVE STREAM &amp; UNBOXING</p>
+            <h2>Product Showcase</h2>
+          </div>
+          <span class="live-viewer-tag"><span class="pulse-dot"></span> 1.4K Watching Live</span>
+        </div>
+
+        <div class="live-grid">
+          <!-- Main Local Unboxing Video Player -->
+          <article class="live-main-card">
+            <div class="video-wrapper" id="main-video-wrapper">
+              <video 
+                id="main-unboxing-video"
+                src="videos/unboxing.mp4"
+                controls 
+                autoplay
+                muted 
+                loop 
+                playsinline
+                poster="images/rc-car.jpg"
+                onerror="handleVideoError(this, 'videos/unboxing.mp4')"
+              >
+                Your browser does not support HTML5 video.
+              </video>
+              <span class="video-badge">RC SHOWCASE</span>
+            </div>
+            <div class="live-card-footer">
+              <div>
+                <h3>Showcase: Remote Control Car &amp; Featured Drops</h3>
+                <p>The next generation of Jada Toys R/C is here with the all-new Fast & Furious Drift R/C! Featuring real drifting action, use the included pistol grip controller to experience R/C like never before by hitting the turbo button to slide this vehicle at speeds like never before! Other features include an extra set of tires with easy mount design and USB charging technology. <br> <br>
+
+Product Features: <br>
+• High performance drifting action <br>
+• Turbo button brings the car to life <br>
+• Pistol grip controller brings precision control <br>
+• Extra set of tires with easy mount design <br>
+• USB charging technology <br> </p>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" data-quick-product="toy-01">
+                Quick Add To Cart (&#8369;1,499.00)
+              </button>
+            </div>
+          </article>
+
+          <!-- Secondary Local Folder Demo Clips -->
+          <div class="reels-column">
+            <article class="reel-card">
+              <video 
+                src="videos/hobbies-demo.mp4" 
+                muted 
+                loop 
+                playsinline 
+                poster="images/paint.jpg"
+                onmouseover="this.play().catch(()=>{})" 
+                onmouseout="this.pause()"
+                onerror="handleVideoError(this, 'videos/hobbies-demo.mp4')"
+              ></video>
+              <div class="reel-overlay">
+                <span class="reel-tag">HOBBIES</span>
+                <h4>Acrylic Paint &amp; Calligraphy Unboxing</h4>
+                <button type="button" class="btn btn-outline btn-xs" data-view-product="hob-01">View Item</button>
+              </div>
+            </article>
+
+            <article class="reel-card">
+              <video 
+                src="videos/hobbies-demo.mp4" 
+                muted 
+                loop 
+                playsinline 
+                poster="images/volleyball.jpg"
+                onmouseover="this.play().catch(()=>{})" 
+                onmouseout="this.pause()"
+                onerror="handleVideoError(this, 'videos/sports-demo.mp4')"
+              ></video>
+              <div class="reel-overlay">
+                <span class="reel-tag">SPORTS GOODS</span>
+                <h4>Pro Volleyball &amp; Basketball Test</h4>
+                <button type="button" class="btn btn-outline btn-xs" data-view-product="spt-01">View Item</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog & Discovery -->
+    <section id="catalog-section" class="catalog-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> STOREFRONT CATALOG</p>
+            <h2>Explore All Products</h2>
+          </div>
+          <p class="results-counter tabular-nums" id="results-count">Showing 20 products</p>
+        </div>
+
+        <!-- Search, Category Tabs, Stock Filter & Sort Controls -->
+        <div class="controls-bar" role="region" aria-label="Catalog Filters">
+          <div class="category-tabs" role="tablist" aria-label="Product Categories">
+            <button type="button" class="tab-btn active" data-category="ALL">All (20)</button>
+            <button type="button" class="tab-btn" data-category="Toys">Toys (6)</button>
+            <button type="button" class="tab-btn" data-category="Hobbies">Hobbies (5)</button>
+            <button type="button" class="tab-btn" data-category="Sports Goods">Sports Goods (9)</button>
+          </div>
+
+          <div class="filter-inputs">
+            <div class="input-group">
+              <label for="search-input" class="sr-only">Search products</label>
+              <input type="search" id="search-input" placeholder="Search toys, hobbies, sports..." />
+            </div>
+
+            <div class="input-group">
+              <label for="stock-filter" class="sr-only">Filter by stock</label>
+              <select id="stock-filter">
+                <option value="ALL">All Stock Status</option>
+                <option value="IN_STOCK">In Stock Only</option>
+                <option value="LOW_STOCK">Low Stock</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label for="sort-select" class="sr-only">Sort products</label>
+              <select id="sort-select">
+                <option value="newest">Sort: Newest</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="catalog-state-container"></div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 IGNITE STOREFRONT. All prices in Philippine Pesos (&#8369;).</p>
+      <p class="footer-note">Note: Account sign-in is required before adding items or checking out.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast-container" class="toast-container" aria-live="assertive"></div>
+
+  <!-- MODAL 1: Authentication (Login / Register first) -->
+  <div class="modal-backdrop" id="auth-modal" hidden>
+    <div class="modal-dialog modal-sm" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="modal-header">
+        <h2 id="auth-modal-title">Sign In to Shop</h2>
+        <button type="button" class="close-modal-btn" data-close-modal="auth-modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab-btn active" id="tab-login">Login</button>
+        <button type="button" class="auth-tab-btn" id="tab-register">Create Account</button>
+      </div>
+
+      <form id="auth-form" novalidate>
+        <input type="hidden" id="auth-mode" value="login" />
+
+        <div class="form-field" id="fullname-field" hidden>
+          <label for="auth-fullname">Full Name <span class="req">*</span></label>
+          <input type="text" id="auth-fullname" placeholder="e.g., Juan Dela Cruz" autocomplete="name" />
+          <span class="error-msg" id="err-auth-fullname"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="auth-email">Gmail Address <span class="req">*</span></label>
+          <input type="email" id="auth-email" placeholder="yourname@gmail.com" autocomplete="email" required />
+          <span class="error-msg" id="err-auth-email"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="auth-password">Password <span class="req">*</span></label>
+          <input type="password" id="auth-password" placeholder="Minimum 6 characters" autocomplete="current-password" required />
+          <span class="error-msg" id="err-auth-password"></span>
+        </div>
+
+        <div class="form-alert" id="auth-form-alert" hidden></div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="auth-submit-btn">
+          Sign In
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Product Detail View -->
+  <div class="modal-backdrop" id="product-modal" hidden>
+    <div class="modal-dialog modal-lg" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <div class="modal-header">
+        <span class="eyebrow" id="detail-category">CATEGORY</span>
+        <button type="button" class="close-modal-btn" data-close-modal="product-modal" aria-label="Close">&times;</button>
+      </div>
+      <div class="detail-grid" id="product-detail-content"></div>
+    </div>
+  </div>
+
+  <!-- DRAWER: Shopping Cart -->
+  <div class="modal-backdrop drawer-backdrop" id="cart-drawer" hidden>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+      <div class="modal-header">
+        <h2 id="cart-drawer-title">Your Shopping Cart</h2>
+        <button type="button" class="close-modal-btn" data-close-modal="cart-drawer" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="drawer-body" id="cart-items-container"></div>
+
+      <div class="drawer-footer" id="cart-footer" hidden>
+        <div class="summary-rows tabular-nums">
+          <div class="summary-row">
+            <span>Items (<span id="cart-total-items">0</span>)</span>
+            <span id="cart-subtotal">&#8369;0.00</span>
+          </div>
+          <div class="summary-row">
+            <span>Estimated Shipping</span>
+            <span id="cart-shipping">&#8369;0.00</span>
+          </div>
+          <div class="summary-row">
+            <span>VAT (12% Included)</span>
+            <span id="cart-tax">&#8369;0.00</span>
+          </div>
+          <div class="summary-row total-row">
+            <span>Total</span>
+            <span id="cart-grand-total">&#8369;0.00</span>
+          </div>
+        </div>
+
+        <div class="cart-footer-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="clear-cart-btn">Clear Cart</button>
+          <button type="button" class="btn btn-primary" id="proceed-checkout-btn">Proceed to Checkout &rarr;</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- MODAL 3: Checkout & Order Placement -->
+  <div class="modal-backdrop" id="checkout-modal" hidden>
+    <div class="modal-dialog modal-lg" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+      <div class="modal-header">
+        <h2 id="checkout-title">Secure Checkout</h2>
+        <button type="button" class="close-modal-btn" data-close-modal="checkout-modal" aria-label="Close">&times;</button>
+      </div>
+
+      <form id="checkout-form" class="checkout-grid" novalidate>
+        <div class="checkout-fields">
+          <h3>1. Delivery &amp; Contact Information</h3>
+
+          <div class="form-field">
+            <label for="chk-name">Recipient Full Name <span class="req">*</span></label>
+            <input type="text" id="chk-name" required />
+            <span class="error-msg" id="err-chk-name"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="chk-phone">Mobile Number (PH Format) <span class="req">*</span></label>
+            <input type="tel" id="chk-phone" placeholder="09171234567" required />
+            <span class="error-msg" id="err-chk-phone"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="chk-address">Complete Shipping Address <span class="req">*</span></label>
+            <textarea id="chk-address" rows="3" placeholder="House/Unit No., Street, Barangay, City, Province" required></textarea>
+            <span class="error-msg" id="err-chk-address"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="chk-delivery">Delivery Method <span class="req">*</span></label>
+            <select id="chk-delivery">
+              <option value="standard">Standard Delivery (3–5 Days) — &#8369;80.00</option>
+              <option value="express">Express Delivery (1–2 Days) — &#8369;180.00</option>
+              <option value="pickup">Store Pickup — Free (&#8369;0.00)</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="chk-payment">Payment Method <span class="req">*</span></label>
+            <select id="chk-payment">
+              <option value="GCash / E-Wallet">GCash / Maya E-Wallet</option>
+              <option value="Cash on Delivery (COD)">Cash on Delivery (COD)</option>
+              <option value="Credit / Debit Card">Credit / Debit Card</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="checkout-summary-box">
+          <h3>2. Order Summary</h3>
+          <div id="checkout-line-items" class="checkout-items-list"></div>
+
+          <div class="summary-rows tabular-nums">
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="chk-subtotal">&#8369;0.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping Fee</span>
+              <span id="chk-shipping">&#8369;0.00</span>
+            </div>
+            <div class="summary-row total-row">
+              <span>Grand Total</span>
+              <span id="chk-grand-total">&#8369;0.00</span>
+            </div>
+          </div>
+
+          <div class="form-alert" id="checkout-form-alert" hidden></div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="place-order-btn">
+            Confirm &amp; Place Order
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 4: Order Confirmation -->
+  <div class="modal-backdrop" id="confirmation-modal" hidden>
+    <div class="modal-dialog modal-md" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+      <div class="confirmation-box" id="confirmation-content"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 5: User Account & Order History -->
+  <div class="modal-backdrop" id="orders-modal" hidden>
+    <div class="modal-dialog modal-lg" role="dialog" aria-modal="true" aria-labelledby="orders-title">
+      <div class="modal-header">
+        <h2 id="orders-title">My Account &amp; Order History</h2>
+        <button type="button" class="close-modal-btn" data-close-modal="orders-modal" aria-label="Close">&times;</button>
+      </div>
+      <div id="orders-history-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
